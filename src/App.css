@@ -495,8 +495,11 @@ textarea:focus-visible {
 }
 
 .guard-number {
+  flex-shrink: 0;
   color: var(--subtle);
   font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 
 .guard-select-wrap {
