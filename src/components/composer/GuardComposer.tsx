@@ -33,6 +33,8 @@ export function GuardComposer({
   onAddGuard,
   onRemoveGuard,
 }: GuardComposerProps) {
+  const guardNumberWidth = Math.max(2, String(selectedGuards.length).length);
+
   return (
     <section className="panel composer-panel">
       <div className="panel-header">
@@ -104,7 +106,10 @@ export function GuardComposer({
         <div className="guard-stack">
           {selectedGuards.map((name, index) => (
             <div className="guard-row" key={index}>
-              <span className="guard-number">
+              <span
+                className="guard-number"
+                style={{ width: `${guardNumberWidth}ch` }}
+              >
                 {String(index + 1).padStart(2, "0")}
               </span>
 
